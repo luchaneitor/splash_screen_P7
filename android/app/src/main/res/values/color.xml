@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_background">#8A2BE2</color> <!-- Azul Violeta -->
+    <color name="primary">#7B68EE</color> <!-- Medium Slate Blue -->
+    <color name="primary_dark">#483D8B</color> <!-- Slate Blue Oscuro -->
+    <color name="accent">#9370DB</color> <!-- Morado Medio -->
+</resources>
